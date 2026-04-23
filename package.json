@@ -27,7 +27,7 @@
   "author": "Sven-Hendrik Haase",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.10.0",
+    "@actions/core": "^1.11.1",
     "@actions/github": "^5.1.1",
     "@lifeomic/attempt": "^3.0.3",
     "@octokit/core": "^4.2.1",
